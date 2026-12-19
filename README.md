@@ -2,7 +2,7 @@
 
 > Demo about using [GitHub Actions](https://docs.github.com/en/actions) as a [MLOps](https://www.databricks.com/glossary/mlops) tool
 
-- **Running live at: https://crypto-predictor.tuukka.net**
+- ~~**Running live at: https://crypto-predictor.tuukka.net**~~
   - Has [Swagger UI](https://swagger.io/tools/swagger-ui/) API documentation
 
 ## Latest Bitcoin forecast
